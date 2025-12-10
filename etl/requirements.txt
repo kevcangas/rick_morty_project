@@ -1,0 +1,5 @@
+pandas
+requests
+s3fs
+pyarrow
+boto3
